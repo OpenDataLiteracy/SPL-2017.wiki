@@ -21,3 +21,7 @@ Activities:
 - DataBasic.io has a bunch of good material https://databasic.io/en/ 
 - Data Therapy https://datatherapy.org/activities/ 
 - School of Data https://schoolofdata.org/
+
+Workshop outlets:
+
+- Community Data Science Workshops https://wiki.communitydata.cc/Community_Data_Science_Workshops
