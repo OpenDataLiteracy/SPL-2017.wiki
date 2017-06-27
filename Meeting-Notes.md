@@ -20,6 +20,24 @@ and general public with same proficiency tiers)
 ```
 ## 6.27.17 Meeting Notes
 
+Brainstorming Breakout Sessions:
+- Fundamentals of Open Data (Open Data 101):  
+-- Data Lifecycle  
+- What to ask of Open Data (Developing questions)  
+- Civic Engagement and Open Data  
+- Using Open Data/ Open Data Use Cases  
+-- Working with Open Data (Tools for use)  
+-- Exploring Open Data Portals  
+-- Analyzing Open Data  
+- Libraries and Open Data (STAFF SPECIFIC?)  
+- Helping Patrons with Open Data (STAFF SPECIFIC)  
+-- **Ideas taken from SPL OPEN DATA MEETING NOTES**  
+-- Librarians as data consumers (you already do this & you can help patrons do it too!)  
+-- What is data analysis?  
+-- Teaching how to use data sources  
+-- Librarians as a data reference--not an interpreter  
+- City's interest in RSJI datasets (ones that might help with inequity)  
+- Presenting/Visualizing Open Data
 
 
 
