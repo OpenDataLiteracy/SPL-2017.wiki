@@ -18,3 +18,8 @@ and general public with same proficiency tiers)
 (created with presenters themselves)
 
 ```
+## 6.27.17 Meeting Notes
+
+
+
+
