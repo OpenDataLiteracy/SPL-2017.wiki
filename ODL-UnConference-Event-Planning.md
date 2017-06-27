@@ -14,10 +14,12 @@ _Staff Pilot_
 - Regional library staff:  
 -- Beginners at Open Data  
 -- Intermediate/Advanced users of Open Data
+
 _Public UnConference_  
 - General Public:  
 -- Beginners at Open Data  
 -- Intermediate/Advanced users of Open Data
+
 _Other Stakeholders_   
 - Library staff
 - library Administration
