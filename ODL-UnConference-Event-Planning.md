@@ -51,7 +51,8 @@ _Staff Pilot_
 - Number and Type of rooms required:
 - Equipment Required:  
 -- Instructor workstation  
--- Projector  
+-- Projector
+  
 _Public UnConference_  
 - Location:  Seattle Public Library, Central Branch
 - Day and Time:  TBD
@@ -96,10 +97,11 @@ Sections to include:
 -- **Initial UnConference Welcome --(5 min.: Presenter TBD)**:  
     1. Self Introduction (brief bio and statement of Interest)  
     2. Statement of purpose (why are we putting this event on?)  
-    3. Introduction to Presenter for Open Data Intro (Why are we here?) 
--- **Open Data Intro.(Why are we here?)--(10 min.: Presenter TBD**:  
--- **Use Case/ Advocacy Story--(10 min.: Presenter TBD)**:  
--- **Logistics--(5 min.: Presenter TBD)**:
+    3. Introduction to Presenter for Open Data Intro (Why are we here?)
+  
+ -- **Open Data Intro.(Why are we here?)--(10 min.: Presenter TBD**:  
+ -- **Use Case/ Advocacy Story--(10 min.: Presenter TBD)**:  
+ -- **Logistics--(5 min.: Presenter TBD)**:
 - Detailed lesson plan (including instructor comments and reminders in outline form)
 ## Survey(s)  
 ** More to come on this**
