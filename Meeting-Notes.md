@@ -57,11 +57,11 @@ _Questions_
 ## Public Events
 
 Breakout Session 1: Concepts + Tools 
-Breakout Session 2: Hands on
-
 
 1. Open Data 101
 2. Tools for working with Open Data
+
+Breakout Session 2: Hands on
 
 3. Scripted walk through how to use open data. 
 4. Advanced walk through particular datasets. 
