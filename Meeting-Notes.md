@@ -18,7 +18,13 @@ and general public with same proficiency tiers)
 (created with presenters themselves)
 
 ```
-## 6.27.17 Meeting Notes
+## 6.27.17 Meeting Notes  
+
+General Notes:  
+- Next steps besides appropriate sign-offs  
+-- Work on handling more logistics (i.e. rooms/times/equip./marketing)  
+-- Flesh out Breakout Sessions (titles, learning objectives, presenters brainstorm)  
+-- Research outcomes measurement and survey development best practices in domain
 
 Brainstorming Breakout Sessions:
 - Fundamentals of Open Data (Open Data 101):  
@@ -37,7 +43,15 @@ Brainstorming Breakout Sessions:
 -- Teaching how to use data sources  
 -- Librarians as a data reference--not an interpreter  
 - City's interest in RSJI datasets (ones that might help with inequity)  
-- Presenting/Visualizing Open Data
+- Presenting/Visualizing Open Data  
+
+_Questions_
+
+- Do we want to go as far as titling/structuring at the class level  
+(ie. Dictating what each session should be about and what the learning objectives should be?—beyond breakout session topics?)  
+ 
+
+
 
 
 
