@@ -66,3 +66,16 @@ Breakout Session 2: Hands on
 3. Scripted walk through how to use open data. 
 4. Advanced walk through particular datasets. 
 
+## Staff Events
+
+Breakout Session 1: Concepts + Tools 
+
+1. Open Data 101
+2. Tools for working with Open Data
+
+Breakout Session 2: Hands on
+
+3. Open Data Services in Libraries
+4. Advanced walk through particular datasets. 
+
+
