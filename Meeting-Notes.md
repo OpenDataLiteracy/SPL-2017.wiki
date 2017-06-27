@@ -75,7 +75,7 @@ Breakout Session 1: Concepts + Tools
 
 Breakout Session 2: Hands on
 
-3. Open Data Services in Libraries
-4. Advanced walk through particular datasets. 
+3. Open Data Services in Libraries 
+4. Advanced walk through data analytics pathways (how to teach someone how to learn about using open data tools - similar to "Your Next Skill" )
 
 
