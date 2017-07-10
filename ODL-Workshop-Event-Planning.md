@@ -2,7 +2,7 @@ Actual working documents are stored locally, and are updated weekly in a Google 
 Link to the folder is available upon request
 
 ## Goals  
-The goal of the Open Data UnConference is to provide participants and opportunity to grow their knowledge and skillset around Open Data. More specifically, the UnConference should empower participants to:  
+The goal of the _Up and Running with Open Data_ event is to provide participants an opportunity to grow their knowledge and skill set around Open Data. More specifically, the event should empower participants to:  
 - Promote staff and/or public engagement with Open Data  
 - Encourage civic participation through Open Data  
 - Make Open Data meaningful for themselves and their community  
@@ -10,12 +10,12 @@ The goal of the Open Data UnConference is to provide participants and opportunit
 - Collaboratively cultivate ideas around Open Data
 
 ## Audience
-_Staff Pilot_  
+_Staff Event_  
 - Regional library staff:  
 -- Beginners at Open Data  
 -- Intermediate/Advanced users of Open Data
 
-_Public UnConference_  
+_Public Event_  
 - General Public:  
 -- Beginners at Open Data  
 -- Intermediate/Advanced users of Open Data
@@ -27,9 +27,9 @@ _Other Stakeholders_
 - Open Data Community
 - Seattle IT
 - Mozilla?
-## Unconference Learning Objectives  
+## _Up and Running with Open Data_ Event Learning Objectives  
 **Individual learning objectives will be present in individual breakout session lesson plans as well**  
-At the conclusion of the Open Data UnConference, participants will be able to:  
+At the conclusion of the _Up and Running with Open Data_ event, participants will be able to:  
 - Answer the question, “What is Open Data?”  (could also be “Describe what open data is”)
 - Describe the purpose and/or impact of Open Data  
 - Develop ideas about uses for Open Data  
@@ -42,32 +42,48 @@ At the conclusion of the Open Data UnConference, participants will be able to:
 **More to come here later**
 
 ## Logistics  
-_Staff Pilot_ 
+_Staff Event_ 
 - Location:  Seattle Public Library, Central Branch
-- Day and Time:  TBD
+- Day and Time:  9/20/17; 9:30am - 12pm 
 - Duration:  2.5 hours (Intro. 30 min.); Breakout Sessions (45 min. each); Closing (30 min.)
 - Number of Breakout Sessions: 2 (each with two tracks)
 - Total Number of Presenters: 
-- Number and Type of rooms required:
+- Number and Type of rooms required: 2 Rooms (including 1 lab for breakout sessions)
 - Equipment Required:  
 -- Instructor workstation  
--- Projector
+-- Projector  
+-- Computer/Laptop 
   
-_Public UnConference_  
+_Public Event_  
 - Location:  Seattle Public Library, Central Branch
-- Day and Time:  TBD
+- Day and Time:  9/9/2017; 10:30am - 1:00pm
 - Duration:  2.5 hours (Intro. 30 min.); Breakout Sessions (45 min. each); Closing (30 min.)
 - Number of Breakout Sessions: 2 (each with two tracks)
 - Total Number of Presenters: 
-- Number and Type of rooms required:
+- Number and Type of rooms required: 2 Rooms (including 1 lab for breakout sessions)
 - Equipment Required:  
 -- Instructor workstation  
--- Projector
+-- Projector  
+-- Computer/Laptop
 
 ## Breakout Sessions  
-The Open Data UnConference will consist of two breakout sessions, each with two tracks respectively: _Beginner_ and _Intermediate/Advanced_.  The breakout sessions and tracks are described below.
+The _Up and Running with Open Data_ event will consist of two breakout sessions, each with two tracks respectively: _Beginner_ and _Intermediate/Advanced_.  The breakout sessions and tracks are described below.
 
-**SEE MEETING NOTES FROM 6/27 Meeting for breakout session brainstorming**
+** Staff Breakout Session 1: 
+- Open Data 101 (_Beginner_)  
+- Open Data Toolkit (_Intermediate_)  
+
+** Staff Breakout Session 2:  
+- Open Data Services in Libraries  
+- Advanced Walk through Data Analytics Pathways  
+
+** Public Breakout Session 1:  
+- Open Data 101 (_Beginner_)  
+- Open Data Toolkit (_Intermediate_)  
+
+** Public Breakout Session 2:  
+- Using Open Data (_Beginner_)  
+- Running Analysis (_Intermediate_) 
 
 ## Lesson Plan Framework:**(Actual template in working doc.)**  
 Sections to include:  
@@ -75,34 +91,10 @@ Sections to include:
 - Unconference breakout session and track
 - Required equipment and resources (both for instructors and participants)
 - Supplemental Materials
-- Learning Objectives
-- Mapping learning objectives to measurable outcomes (**NOT SURE IF THIS IS NEEDED**)  
+- Learning Objectives 
 - Lesson Overview
 - Detailed lesson plan (including instructor comments and reminders in outline form)
 
-## UnConference Intro. Lesson Plan **(Mock-UP)**  
-- Session Title and Instructor/Presenter name:  **Open Data UnConference Introduction; _Presenter TBD_**  
-- Unconference breakout session and track:  **Pre Breakout Session; No associated track**
-- Required equipment and resources (both for instructors and participants):  
--- _Instructors_: Room with Instructor workstation, Projector, Laptop/Computer, Microphone?
-- Supplemental Materials: **Sign in sheet?, PowerPoint Presentation(s), Agendas/Session Information handouts, Additional Open Data Resources available**
-- Learning Objectives: 
-**At the end of the Open Data UnConference introductory session, participants will be able to:**  
--- Explain in general terms, what Open Data is  
--- Describe the importance of Open Data  
--- ***MAY BE MORE HERE***
-- Mapping learning objectives to measurable outcomes (**NOT SURE IF THIS IS NEEDED**):  
-**TBD**  
-- Lesson Overview  
--- **Initial UnConference Welcome --(5 min.: Presenter TBD)**:  
-    1. Self Introduction (brief bio and statement of Interest)  
-    2. Statement of purpose (why are we putting this event on?)  
-    3. Introduction to Presenter for Open Data Intro (Why are we here?)
-  
- -- **Open Data Intro.(Why are we here?)--(10 min.: Presenter TBD**:  
- -- **Use Case/ Advocacy Story--(10 min.: Presenter TBD)**:  
- -- **Logistics--(5 min.: Presenter TBD)**:
-- Detailed lesson plan (including instructor comments and reminders in outline form)
 ## Survey(s)  
 ** More to come on this**
 
