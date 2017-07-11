@@ -79,7 +79,12 @@ The _Up and Running with Open Data_ event will consist of two breakout sessions,
 
 **Staff Breakout Session 2:**  
 - Open Data Services in Libraries  
+  _Led By:_  David Christensen  
+  _Description:_ This session serves as an introduction to the library’s role in Open Data. From What is Data Literacy? to How do I evaluate a dataset?, this session will provide you with tools and tips for understanding how to help both yourself and patrons to navigate Open Data.   
+
 - Advanced Walk through Data Analytics Pathways  
+  _Led By:_ Nic Weber  
+  _Description:_ This session is all about a hands-on exploration of Open Data tools and resources!  It is meant to provide you a foundation for assisting patrons in finding and utilizing analytic tools with Open Data.   
 
 **Public Breakout Session 1:**  
 - Open Data 101 (_Beginner_)  
@@ -92,7 +97,12 @@ The _Up and Running with Open Data_ event will consist of two breakout sessions,
 
 **Public Breakout Session 2:**  
 - Using Open Data (_Beginner_)  
-- Running Analysis (_Intermediate_) 
+  _Led By:_ David Christensen  
+  _Description:_ This session is a hands-on introduction to using Open Data.  It is meant for those who haven’t yet explored Open Datasets or Open Data portals.  Learn how to filter datasets, create different views, and download them to your local computer for further analysis.  
+   
+- Running Analysis (_Intermediate_)  
+  _Led By:_ Nic Weber  
+  _Description:_ This session is for those who would like to take a deeper dive into analyzing an Open Dataset.  It will provide you a blueprint for using data to find an answer to a specific question.  In order to do this, you will focus on using a specific tool for analysis and visualization.  
 
 ## Lesson Plan Framework:**(Actual template in working doc.)**  
 Sections to include:  
