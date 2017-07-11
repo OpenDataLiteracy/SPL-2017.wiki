@@ -87,7 +87,7 @@ The _Up and Running with Open Data_ event will consist of two breakout sessions,
 ## Lesson Plan Framework:**(Actual template in working doc.)**  
 Sections to include:  
 - Session Title and Instructor/Presenter name  
-- Unconference breakout session and track
+- Workshop breakout session and track
 - Required equipment and resources (both for instructors and participants)
 - Supplemental Materials
 - Learning Objectives 
@@ -95,6 +95,14 @@ Sections to include:
 - Detailed lesson plan (including instructor comments and reminders in outline form)
 
 ## Survey(s)  
-** More to come on this**
+** More to come on this**  
+
+## Resource List  
+- [NeighborhoodIndicators.org](http://www.neighborhoodindicators.org/data-tech/course-catalog/data-101-community-facts)
+- [data.gov](https://www.data.gov/open-gov/) 
+- [Data Therapy](https://datatherapy.org/activities)
+- [databasic.io](https://databasic.io/en/)
+- [ocio.wa.gov](https://ocio.wa.gov/open-data/open-data-your-library)
+
 
   
