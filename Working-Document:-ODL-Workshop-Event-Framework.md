@@ -70,6 +70,9 @@ The _Up and Running with Open Data_ event will consist of two breakout sessions,
 
 ** Staff Breakout Session 1: 
 - Open Data 101 (_Beginner_)  
+  _Led By:_ Sarah Carrier  
+  _Description:_ This session is meant to be an introduction to Open Data.  It is geared toward those who have little to no exposure to the subject.  This track is focused on data and Open Data both conceptually and practically, but isn’t intended as a hands-on experience working with Open Data.  
+   
 - Open Data Toolkit (_Intermediate_)  
 
 ** Staff Breakout Session 2:  
@@ -78,6 +81,7 @@ The _Up and Running with Open Data_ event will consist of two breakout sessions,
 
 ** Public Breakout Session 1:  
 - Open Data 101 (_Beginner_)  
+  _Led By:_ Sarah Carrier 
 - Open Data Toolkit (_Intermediate_)  
 
 ** Public Breakout Session 2:  
