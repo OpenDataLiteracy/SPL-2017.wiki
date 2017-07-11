@@ -86,18 +86,21 @@ Breakout Session 2: Hands on
 ---
 ## 7/11/17 Meeting Notes  
 
-Update on progress  
+Update on progress    
+- Report on meeting with David Doyle  
+- Reach out to Will Saunders as potential key speaker  
+- Make sure all documents and progress reside on git (or at least are public)
   
 **Who is leading what:**  
 _Staff:_   
-- Open Data 101:  
-- Open Data Toolkit:  
-- Open Data and Library Services:  
-- Advanced walk through data analytics pathways:  
+- Open Data 101:  Sarah
+- Open Data Toolkit:  Nic
+- Open Data and Library Services: David 
+- Advanced walk through data analytics pathways:  Nic
  
 _Public:_  
-- Open Data 101:  
-- Open Data Toolkit:  
-- Using Open Data:  
-- Running Analysis:  
+- Open Data 101: Sarah 
+- Open Data Toolkit:  Nic
+- Using Open Data:  David
+- Running Analysis:  Nic
 
