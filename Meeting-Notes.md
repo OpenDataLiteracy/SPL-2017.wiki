@@ -88,7 +88,7 @@ Breakout Session 2: Hands on
 
 Update on progress  
   
-**Who is leading what:  
+**Who is leading what:**  
 _Staff:_   
 - Open Data 101:  
 - Open Data Toolkit:  
