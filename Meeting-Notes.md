@@ -81,5 +81,23 @@ Breakout Session 2: Hands on
 
 ---
 
-- YourNextSkill.com as a model for how public users could exit with resource to continue working with open data
-- 
+- YourNextSkill.com as a model for how public users could exit with resource to continue working with open data  
+
+---
+## 7/11/17 Meeting Notes  
+
+Update on progress  
+  
+**Who is leading what:  
+_Staff:_   
+- Open Data 101:  
+- Open Data Toolkit:  
+- Open Data and Library Services:  
+- Advanced walk through data analytics pathways:  
+ 
+_Public:_  
+- Open Data 101:  
+- Open Data Toolkit:  
+- Using Open Data:  
+- Running Analysis:  
+
