@@ -112,7 +112,7 @@ Sections to include:
 - Supplemental Materials
 - Learning Objectives 
 - Lesson Overview
-- Detailed lesson plan (including instructor comments and reminders in outline form)
+- Detailed lesson plan (including instructor comments and reminders in outline form)-- This will be included in final framework/git repository as documentation for others to use and access.
 
 ## Survey(s)  
 ** More to come on this**  
