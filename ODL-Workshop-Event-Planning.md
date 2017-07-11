@@ -102,7 +102,12 @@ Sections to include:
 - [data.gov](https://www.data.gov/open-gov/) 
 - [Data Therapy](https://datatherapy.org/activities)
 - [databasic.io](https://databasic.io/en/)
-- [ocio.wa.gov](https://ocio.wa.gov/open-data/open-data-your-library)
+- [ocio.wa.gov](https://ocio.wa.gov/open-data/open-data-your-library)  
+- [ocio.wa.gov - open data trainings](http://training.theodi.org/InADay/#/id/co-01)  
+- [Tableau Researcher: data visualization](https://eagereyes.org/blog/2011/visualization-is-growing-up)   
+ 
+
+
 
 
   
