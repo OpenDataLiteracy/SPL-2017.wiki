@@ -1,4 +1,4 @@
-Actual working documents are stored locally, and are updated weekly in a Google Drive folder here [HERE]
+Actual working documents are stored locally, and are updated weekly in a Google Drive folder here [HERE](https://drive.google.com/drive/folders/0BxXzqEias9VoUzlkcGVlYTRaZDg?usp=sharing)
 
 ## Goals  
 The goal of the _Up and Running with Open Data_ event is to provide participants an opportunity to grow their knowledge and skill set around Open Data. More specifically, the event should empower participants to:  
