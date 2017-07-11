@@ -68,23 +68,29 @@ _Public Event_
 ## Breakout Sessions  
 The _Up and Running with Open Data_ event will consist of two breakout sessions, each with two tracks respectively: _Beginner_ and _Intermediate/Advanced_.  The breakout sessions and tracks are described below.
 
-** Staff Breakout Session 1: 
+** Staff Breakout Session 1:** 
 - Open Data 101 (_Beginner_)  
   _Led By:_ Sarah Carrier  
   _Description:_ This session is meant to be an introduction to Open Data.  It is geared toward those who have little to no exposure to the subject.  This track is focused on data and Open Data both conceptually and practically, but isn’t intended as a hands-on experience working with Open Data.  
    
 - Open Data Toolkit (_Intermediate_)  
+  _Led By:_  Nic Weber  
+  _Description:_ This session is a more in depth introduction to Open Data, highlighting Open Data tools.  It is geared toward those who already have some exposure to the subject.  While this session is also focused on practical uses of Open Data, it delves further into: What tools can I use with Open Data, and how might I acquire and apply them?  
 
-** Staff Breakout Session 2:  
+** Staff Breakout Session 2:**  
 - Open Data Services in Libraries  
 - Advanced Walk through Data Analytics Pathways  
 
-** Public Breakout Session 1:  
+** Public Breakout Session 1:**  
 - Open Data 101 (_Beginner_)  
-  _Led By:_ Sarah Carrier 
+  _Led By:_ Sarah Carrier  
+    _Description:_ This session is meant to be an introduction to Open Data.  It is geared toward those who have little to no exposure to the subject.  This track is focused on data and Open Data both conceptually and practically, but isn’t intended as a hands-on experience working with Open Data.  
+ 
 - Open Data Toolkit (_Intermediate_)  
+  _Led By:_  Nic Weber  
+  _Description:_ This session is a more in depth introduction to Open Data, highlighting Open Data tools.  It is geared toward those who already have some exposure to the subject.  While this session is also focused on practical uses of Open Data, it delves further into: What tools can I use with Open Data, and how might I acquire and apply them?  
 
-** Public Breakout Session 2:  
+** Public Breakout Session 2:**  
 - Using Open Data (_Beginner_)  
 - Running Analysis (_Intermediate_) 
 
