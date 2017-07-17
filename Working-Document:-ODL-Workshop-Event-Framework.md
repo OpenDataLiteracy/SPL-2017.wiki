@@ -82,7 +82,7 @@ The _Up and Running with Open Data_ event will consist of two breakout sessions,
   _Led By:_  David Christensen  
   _Description:_ This session serves as an introduction to the library’s role in Open Data. From What is Data Literacy? to How do I evaluate a dataset?, this session will provide you with tools and tips for understanding how to help both yourself and patrons to navigate Open Data.   
 
-- Advanced Walk through Data Analytics Pathways  
+- Running Analysis  
   _Led By:_ Nic Weber  
   _Description:_ This session is all about a hands-on exploration of Open Data tools and resources!  It is meant to provide you a foundation for assisting patrons in finding and utilizing analytic tools with Open Data.   
 
