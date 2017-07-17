@@ -45,7 +45,9 @@ _Staff Event_
 - Location:  Seattle Public Library, Central Branch
 - Day and Time:  9/20/17; 9:30am - 12pm 
 - Duration:  2.5 hours (Intro. 30 min.); Breakout Sessions (45 min. each); Closing (30 min.)
-- Number of Breakout Sessions: 2 (each with two tracks)
+- Number of Breakout Sessions: 2 (each with two tracks)  
+- Opening/Keynote Speaker:  David Doyle  
+- Closing Remarks:  TBD
 - Total Number of Presenters: 
 - Number and Type of rooms required: 2 Rooms (including 1 lab for breakout sessions)
 - Equipment Required:  
@@ -57,7 +59,9 @@ _Public Event_
 - Location:  Seattle Public Library, Central Branch
 - Day and Time:  9/9/2017; 10:30am - 1:00pm
 - Duration:  2.5 hours (Intro. 30 min.); Breakout Sessions (45 min. each); Closing (30 min.)
-- Number of Breakout Sessions: 2 (each with two tracks)
+- Number of Breakout Sessions: 2 (each with two tracks)  
+- Opening/Keynote Speaker:  David Doyle  
+- Closing Remarks:  Candace Faber
 - Total Number of Presenters: 
 - Number and Type of rooms required: 2 Rooms (including 1 lab for breakout sessions)
 - Equipment Required:  
